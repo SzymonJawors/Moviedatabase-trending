@@ -5,7 +5,8 @@
 # 🇵🇱
 
 
-# Aplikacja z filmami, ma dostęp do bazy danych i na podstawie wyszukiwań pokazuje filmy w sekcji Trending. Aplikacje można zobaczyć tutaj:
+# Aplikacja z filmami, ma dostęp do bazy danych i na podstawie wyszukiwań pokazuje filmy w sekcji Trending. Aplikacje można zobaczyć tutaj na Vercelu: [Klik](https://moviedatabase-trending.vercel.app)
+
 
   
 > Aplikacja stworzona w React , pobiera ona API ze strony https://www.themoviedb.org (trzeba posiadać własny klucz API i ustawić go).
@@ -32,7 +33,7 @@ npm run dev
 
 #  Film database
 
-> This app has access to the database, and based on searches, it shows films in the trending section.
+> This app has access to the database, and based on searches, it shows films in the trending section. You can go through the app here on Vercel: [Click](https://moviedatabase-trending.vercel.app)
 > A React application that takes API from https://www.themoviedb.org (you need your own API key). 
 
 ---
